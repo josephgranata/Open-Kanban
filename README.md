@@ -1,14 +1,14 @@
-# Open Kanban Beta 2.0
+# Open Kanban Beta 2.01
 
 | Open Kanban Metadata |||
 | :------------ | -----------: | -------------------: |
 | Author:     | Joseph Hurtado  | Joseph at Granata dot cc |
 | Contributor: | Annita Yegorova Hurtado | Annita at Granata dot cc |
 | Sponsor:    | Granata Consulting    | [Granata.cc](https://granata.cc) |
-| **New v2 Repository:**	| Open Kanban BETA v2.0  | [https://github.com/josephgranata/Open-Kanban](https://github.com/josephgranata/Open-Kanban) |
+| **New v2 Repository:**	| Open Kanban BETA v2.01  | [https://github.com/josephgranata/Open-Kanban](https://github.com/josephgranata/Open-Kanban) |
 | Original v1 Repository:	| Open Kanban on GitHub | [https://github.com/agilelion/Open-Kanban](https://github.com/agilelion/Open-Kanban)|
-| Document Name:	| Open Kanban Method BETA v2 | This page describes the Open Kanban method |
-| Release and License:     | **BETA 2.0** |  [CC-BY 3.0](http://creativecommons.org/licenses/by/3.0/) |
+| Document Name:	| Open Kanban Method BETA v2.01 | This page describes the Open Kanban method |
+| Release and License:     | **BETA 2.01** |  [CC-BY 3.0](http://creativecommons.org/licenses/by/3.0/) |
 
 ## Preamble - Open Kanban v2 Goal
 * I wrote Open Kanban in 2013, unbelievable but it's been now more than 11 years since this open source method was summarized and shared freely with the world.
@@ -144,5 +144,4 @@ Finally do consider contributing to the sponsor behind this project: AgileLion I
 We truly believe in an open, collaborative Open Kanban Movement for all, thanks so much for staying with us all the way to the end Open Kanban's main document. May the values and principles of Open Kanban be useful to all of you!
 
 Joseph Hurtado  
-Founder [AgileLion Institute](http://agilelion.com)  
-Kanban Ace Coach - An Open Kanban Method
+Founder and CTO [Granata Consulting](https://granata.cc)
