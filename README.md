@@ -125,21 +125,14 @@ We only ask you that you:
 	- Contribute your best ideas back to Open Kanban root repository.
 
 ## How Can You Contribute?
-First of all talk about and recommend Open Kanban! You can find the company behind this idea: AgileLion Institute on [Twitter](https://twitter.com/AgileLionInst), [LinkedIn](http://www.linkedin.com/company/agilelion-institute), [Google Plus](https://plus.google.com/104894673916035923996/posts), and on the [web](http://agilelion.com). 
+I am in the middle of updating Open Kanban so that it aligns with the current era where Artificial Intelligence is changing the nature of work, and the workflows we all use, so for now the main ways you can contribute is to help me finish the job.
 
-Second, if you understand Kanban well, and wish to contribute, get familiar with Git, fork us and contribute back to us by submitting your [pull request](https://help.github.com/articles/creating-a-pull-request) on [GitHub](https://github.com/agilelion/Open-Kanban)! 
+If you would like to do help we welcome it in the following areas:
 
-Third, our vision of Open Kanban is much bigger than this document, we want to make Open Kanban into an independent website, and spread the Open Kanban Movement around the world of Agile and Lean practitioners. If you would like to do more we welcome your help in any of the following areas:
-
-* Translations. We would like to reach the world with Open Kanban. We welcome translators from any part of the world!
 * Graphic Design. We would like to create several logos to identify people who follow, support us, or join forces as Open Kanban Methods or Certified Education providers.
 * Web Design and Development. We would like to have a website dedicated to Open Kanban, where people can find information about the project, education providers and like minded people who support the initiative. We are committed to Open Source solutions and languages such as PHP, Drupal and Ruby on Rails.
 * Hosting. If you would like to host our website, let us know. We are committed to open source operating systems such as Linux and FreeBSD.
-* Open Kanban Education. Join our initiative to offer Certified Open Kanban courses. We are in the early stages of this initiative; we would like to join forces with several education providers who share our vision for an Open Kanban alternative in the market. If you are interested please [contact us.](http://agilelion.com/contact)  
-* Financial Support. A financial donation page will be created soon, but if you want to contribute now, feel free to contact us [directly.](http://agilelion.com/contact)  
-* Ideas and Suggestions. We welcome them in our [forum!](http://www.linkedin.com/groups?home=&amp;gid=4809439) 
-
-Finally do consider contributing to the sponsor behind this project: AgileLion Institute by taking a [class with us.](http://agilelion.com/agile-kanban-classes) Our Kanban Ace course is the first one that is fully based on Open Kanban, and while you learn you make Open Kanban stronger.
+* Financial Support. Visit our page at Granata Consulting, and [contact us](https://granata.cc/contact/), we will gladly accept donations.  
 
 We truly believe in an open, collaborative Open Kanban Movement for all, thanks so much for staying with us all the way to the end Open Kanban's main document. May the values and principles of Open Kanban be useful to all of you!
 
